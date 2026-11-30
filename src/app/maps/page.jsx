@@ -6,6 +6,8 @@ import { PROFILE, SECTIONS, RANDOM_PLACES } from '../components/gmaps/sections.j
 import TopBar from '../components/gmaps/TopBar.jsx'
 import DetailPanel from '../components/gmaps/DetailPanel.jsx'
 import Toast from '../components/gmaps/Toast.jsx'
+import { ProductTour } from '../components/tour/ProductTour'
+import { MAPS_TOUR_KEY, mapsTourSteps } from '../components/tour/tours'
 
 const MapView = dynamic(() => import('../components/gmaps/MapView.jsx'), {
   ssr: false,
@@ -74,6 +76,7 @@ export default function App() {
         />
       )}
       {toast && <Toast key={toast.key} message={toast.message} />}
+      <ProductTour storageKey={MAPS_TOUR_KEY} steps={mapsTourSteps} delayMs={700} />
     </div>
   )
 }

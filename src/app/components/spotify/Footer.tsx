@@ -23,6 +23,7 @@ const Footer = ({ nowPlaying }: FooterProps) => {
 
     return (
         <motion.div 
+            data-tour="spotify-player"
             className='fixed bottom-0 z-40 flex h-[90px] w-full items-center justify-between border-t border-[#282828] bg-black px-4 max-sm:px-3'
             initial={{ y: 90 }}
             animate={{ y: 0 }}

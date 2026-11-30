@@ -1,0 +1,72 @@
+"use client";
+
+import type { Config, DriveStep } from "driver.js";
+import "driver.js/dist/driver.css";
+
+export type TourStep = DriveStep;
+
+type TourOptions = {
+  steps: TourStep[];
+  storageKey: string;
+  popoverClass?: string;
+  doneBtnText?: string;
+};
+
+let activeTour: { destroy: () => void } | null = null;
+
+export const hasSeenTour = (storageKey: string) => {
+  try {
+    return window.localStorage.getItem(storageKey) === "1";
+  } catch {
+    return false;
+  }
+};
+
+export const markTourSeen = (storageKey: string) => {
+  try {
+    window.localStorage.setItem(storageKey, "1");
+  } catch {
+    // Ignore storage failures; the tour can still run.
+  }
+};
+
+export const startProductTour = async ({
+  steps,
+  storageKey,
+  popoverClass = "portfolio-tour",
+  doneBtnText = "Got it",
+}: TourOptions) => {
+  if (typeof window === "undefined" || !steps.length) return;
+
+  const { driver } = await import("driver.js");
+
+  activeTour?.destroy();
+
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const config: Config = {
+    showProgress: true,
+    animate: !reducedMotion,
+    smoothScroll: true,
+    allowClose: true,
+    overlayOpacity: 0.68,
+    stagePadding: 10,
+    stageRadius: 14,
+    popoverClass,
+    nextBtnText: "Next",
+    prevBtnText: "Back",
+    doneBtnText,
+    progressText: "{{current}} / {{total}}",
+    skipMissingElement: true,
+    waitForElement: 2500,
+    steps,
+    onDestroyed: () => {
+      markTourSeen(storageKey);
+      activeTour = null;
+    },
+  };
+
+  const tour = driver(config);
+  activeTour = tour;
+  tour.drive();
+};

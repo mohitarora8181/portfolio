@@ -34,7 +34,7 @@ export default function TopBar({ profile, sections, activeId, onSelect, onSurpri
   return (
     <header className="topbar">
       {/* Search pill */}
-      <div className="search-pill">
+      <div className="search-pill" data-tour="maps-search">
         <input
           type="text"
           placeholder={`Search ${profile.firstName}'s portfolio`}
@@ -78,7 +78,7 @@ export default function TopBar({ profile, sections, activeId, onSelect, onSurpri
       </div>
 
       {/* Category chips */}
-      <div className="chips-wrap">
+      <div className="chips-wrap" data-tour="maps-chips">
         <div className="chips" ref={chipsRef}>
           {sections.map((s) => (
             <button

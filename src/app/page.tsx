@@ -13,11 +13,14 @@ import {
   LinkedIn,
   Palette,
   RocketLaunch,
+  HelpOutline,
   Search,
   Science,
-  Tune,
   WorkOutline,
 } from "@mui/icons-material";
+import { ProductTour } from "@/src/app/components/tour/ProductTour";
+import { HOME_TOUR_KEY, homeTourSteps } from "@/src/app/components/tour/tours";
+import { startProductTour } from "@/src/app/components/tour/tourEngine";
 import {
   getAppShowcases,
   getLoadedPortfolioData,
@@ -222,7 +225,7 @@ export default function Home() {
           <div className="absolute inset-0 bg-[linear-gradient(#e8eaed_1px,transparent_1px),linear-gradient(90deg,#e8eaed_1px,transparent_1px)] bg-[size:72px_72px] opacity-30" />
         </motion.div>
 
-        <div className={`absolute left-6 top-5 z-10 flex items-center gap-2 rounded-full border px-2 py-2 shadow-sm backdrop-blur ${theme.panel}`}>
+        <div data-tour="home-theme" className={`absolute left-6 top-5 z-10 flex items-center gap-2 rounded-full border px-2 py-2 shadow-sm backdrop-blur ${theme.panel}`}>
           <span className="grid h-8 w-8 place-items-center rounded-full">
             <Palette sx={{ fontSize: 18 }} />
           </span>
@@ -240,15 +243,22 @@ export default function Home() {
           ))}
         </div>
 
-        <div className="absolute right-6 top-5 z-10 flex items-center gap-4 text-sm font-medium max-sm:hidden">
-          <a href={data.meta.links.github} target="_blank" className={`flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-2 ${theme.hover}`}>
-            <GitHub sx={{ fontSize: 18 }} /> GitHub
-          </a>
-          <a href={data.meta.links.linkedin} target="_blank" className={`flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-2 ${theme.hover}`}>
-            <LinkedIn sx={{ fontSize: 18 }} /> LinkedIn
-          </a>
-          <button className={`grid h-10 w-10 cursor-pointer place-items-center rounded-full ${theme.hover}`}>
-            <Tune sx={{ fontSize: 21 }} />
+        <div data-tour="home-links" className="absolute right-6 top-5 z-10 flex items-center gap-4 text-sm font-medium max-sm:hidden">
+          <div data-tour="home-socials" className="flex items-center gap-1">
+            <a href={data.meta.links.github} target="_blank" className={`flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-2 ${theme.hover}`}>
+              <GitHub sx={{ fontSize: 18 }} /> GitHub
+            </a>
+            <a href={data.meta.links.linkedin} target="_blank" className={`flex cursor-pointer items-center gap-1.5 rounded-full px-3 py-2 ${theme.hover}`}>
+              <LinkedIn sx={{ fontSize: 18 }} /> LinkedIn
+            </a>
+          </div>
+          <button
+            type="button"
+            aria-label="How this portfolio works"
+            onClick={() => startProductTour({ steps: homeTourSteps, storageKey: HOME_TOUR_KEY, doneBtnText: "Start exploring" })}
+            className={`grid h-10 w-10 cursor-pointer place-items-center rounded-full ${theme.hover}`}
+          >
+            <HelpOutline sx={{ fontSize: 21 }} />
           </button>
           <img src={data.meta.avatar} alt="" className="h-10 w-10 rounded-full object-cover ring-2 ring-[#4285f4]" />
         </div>
@@ -259,7 +269,7 @@ export default function Home() {
           transition={{ duration: 0.55, ease: "easeOut" }}
           className="relative z-10 flex w-full flex-col items-center"
         >
-          <h1 className="select-none text-center text-[82px] font-semibold leading-none tracking-[-0.035em] max-md:text-[64px] max-sm:text-[42px]">
+          <h1 data-tour="home-name" className="select-none text-center text-[82px] font-semibold leading-none tracking-[-0.035em] max-md:text-[64px] max-sm:text-[42px]">
             {nameLetters.map((letter, index) => (
               <motion.span
                 key={`${letter}-${index}`}
@@ -289,7 +299,7 @@ export default function Home() {
             {data.meta.tagline}
           </motion.p>
 
-          <div className="mt-4 hidden items-center justify-center gap-2 max-sm:flex">
+          <div data-tour="home-socials" className="mt-4 hidden items-center justify-center gap-2 max-sm:flex">
             <a
               href={data.meta.links.github}
               target="_blank"
@@ -315,6 +325,7 @@ export default function Home() {
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.18, duration: 0.5 }}
+            data-tour="home-search"
             className="relative mt-8 w-full max-w-[760px]"
           >
             <label className={`flex h-[58px] items-center rounded-full border px-5 shadow-[0_10px_35px_rgba(60,64,67,0.18)] transition hover:shadow-[0_14px_40px_rgba(60,64,67,0.24)] ${theme.search}`}>
@@ -357,7 +368,7 @@ export default function Home() {
             </label>
           </motion.div>
 
-          <div className="mt-7 flex flex-wrap justify-center gap-3">
+          <div data-tour="home-stats" className="mt-7 flex flex-wrap justify-center gap-3">
             {stats.map((item, index) => (
               <motion.div
                 key={item.label}
@@ -373,7 +384,7 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="mt-8 grid max-w-[760px] grid-cols-3 gap-x-5 gap-y-4 sm:grid-cols-5">
+          <div data-tour="home-apps" className="mt-8 grid max-w-[760px] grid-cols-3 gap-x-5 gap-y-4 sm:grid-cols-5">
             {filteredApps.map((app, index) => (
               <motion.div
                 key={app.name}
@@ -385,6 +396,7 @@ export default function Home() {
               >
                 <Link
                   href={app.href}
+                  data-tour={`home-${app.name.toLowerCase().replace(/\s+/g, "-")}`}
                   className={`group flex h-[112px] w-[112px] cursor-pointer flex-col items-center justify-center rounded-2xl hover:shadow-lg max-sm:h-[104px] max-sm:w-[104px] ${theme.shortcut}`}
                 >
                   <span className={`grid h-[58px] w-[58px] place-items-center rounded-2xl shadow-[0_8px_22px_rgba(60,64,67,0.16)] ring-1 transition group-hover:shadow-[0_12px_28px_rgba(60,64,67,0.22)] ${theme.shortcutIcon}`}>
@@ -404,6 +416,7 @@ export default function Home() {
             >
               <Link
                 href={"/launch"}
+                data-tour="home-lab"
                 className={`group flex h-[112px] w-[112px] cursor-pointer flex-col items-center justify-center rounded-2xl hover:shadow-lg max-sm:h-[104px] max-sm:w-[104px] ${theme.shortcut}`}
               >
                 <span className="grid h-[58px] w-[58px] place-items-center rounded-full bg-[#e8f0fe] text-[#174ea6] shadow-sm">
@@ -418,6 +431,7 @@ export default function Home() {
         <motion.a
           href={data.meta.resume_url}
           target="_blank"
+          data-tour="home-resume"
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.9 }}
@@ -425,6 +439,13 @@ export default function Home() {
         >
           View Resume
         </motion.a>
+        <ProductTour
+          storageKey={HOME_TOUR_KEY}
+          steps={homeTourSteps}
+          delayMs={900}
+          doneBtnText="Start exploring"
+          buttonClassName={`fixed bottom-6 left-6 z-[1100] flex cursor-pointer items-center gap-2 rounded-full border px-4 py-2.5 text-sm font-semibold shadow-md backdrop-blur ${theme.panel}`}
+        />
       </section>
     </main>
   );

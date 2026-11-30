@@ -35,6 +35,7 @@ const Navbar: React.FC<NavbarProps> = ({ setIsSidebarOpen }) => {
 
   return (
     <motion.div
+      data-tour="youtube-nav"
       className="fixed left-0 top-0 z-[1000] flex w-full items-center justify-between gap-2 bg-white p-2 px-3 text-black"
       initial={{ opacity: 0, y: -20 }}
       animate={{ opacity: 1, y: 0 }}

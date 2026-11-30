@@ -63,7 +63,7 @@ const VideoTiles: React.FC<VideoTilesProps> = ({
     const primaryDetails = selectedTopic.details.slice(0, isSkillTopic ? 10 : 4);
 
     return (
-        <main className={`flex h-full flex-col gap-3 overflow-hidden bg-[#202124] p-4 pb-[92px] transition-all duration-300 ${panelOpen ? 'pr-[392px]' : 'pr-4'} max-lg:pr-4 max-sm:overflow-y-auto max-sm:p-2 max-sm:pb-[132px] max-sm:scrollbar-none`}>
+        <main data-tour="gmeet-stage" className={`flex h-full flex-col gap-3 overflow-hidden bg-[#202124] p-4 pb-[92px] transition-all duration-300 ${panelOpen ? 'pr-[392px]' : 'pr-4'} max-lg:pr-4 max-sm:overflow-y-auto max-sm:p-2 max-sm:pb-[132px] max-sm:scrollbar-none`}>
             <div className={`grid min-h-0 flex-1 gap-3 max-sm:flex-none ${panelOpen ? 'grid-cols-1' : 'grid-cols-[minmax(0,1fr)_280px]'} max-xl:grid-cols-1`}>
                 <section className="grid min-h-0 gap-3 overflow-hidden rounded-[22px] bg-[#202124] max-lg:overflow-y-auto max-lg:scrollbar-none max-sm:overflow-visible">
                     <div className="grid min-h-0 grid-cols-[minmax(0,1.35fr)_minmax(320px,0.65fr)] gap-3 max-lg:grid-cols-1 max-sm:min-h-0">

@@ -45,6 +45,7 @@ export const Chats: React.FC<ChatsProps> = ({ setSelectedChat, selectedChat }) =
 
     return (
         <motion.aside
+            data-tour="whatsapp-chats"
             className="flex h-full w-[450px] min-w-[450px] flex-col overflow-hidden bg-white max-sm:w-full max-sm:min-w-0"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}

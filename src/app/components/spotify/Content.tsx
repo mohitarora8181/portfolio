@@ -86,7 +86,7 @@ const Content = ({ query, onQueryChange, onNowPlayingChange }: ContentProps) => 
     }, [activeFilter, query]);
 
     return (
-        <div className='flex h-full overflow-hidden pb-[90px] pt-16 max-sm:block max-sm:overflow-y-auto max-sm:pb-[96px]'>
+        <div data-tour="spotify-library" className='flex h-full overflow-hidden pb-[90px] pt-16 max-sm:block max-sm:overflow-y-auto max-sm:pb-[96px]'>
             <motion.aside
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ opacity: 1, x: 0 }}

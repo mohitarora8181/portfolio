@@ -68,6 +68,7 @@ const Sidebar: React.FC<SidebarProps> = ({ activeFilter, onFilterChange }) => {
 
     return (
         <motion.div
+            data-tour="youtube-sidebar"
             className="youtube-sidebar-scroll sticky top-[72px] flex h-[calc(100vh-72px)] w-[200px] flex-col overflow-y-auto text-gray-900"
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}

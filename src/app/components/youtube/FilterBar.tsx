@@ -11,6 +11,7 @@ type FilterBarProps = {
 const FilterBar: React.FC<FilterBarProps> = ({ activeFilter, filters, onChange, sidebarOpen }) => {
     return (
         <motion.div
+            data-tour="youtube-filters"
             className={`sticky top-[56px] z-20 flex gap-3 overflow-x-auto bg-white px-5 py-3 scrollbar-none ${
                 sidebarOpen ? 'max-sm:w-full' : 'w-full'
             }`}

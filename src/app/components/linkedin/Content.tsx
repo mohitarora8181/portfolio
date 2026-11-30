@@ -99,7 +99,7 @@ const Content = ({ query, onQueryChange, activeSection, onSectionChange }: Conte
 
     return (
         <div className="mx-auto grid w-full max-w-[1188px] grid-cols-[225px_minmax(0,555px)_300px] items-start gap-6 px-10 pt-6 max-lg:grid-cols-[225px_minmax(0,555px)] max-sm:block max-sm:px-2 max-sm:pb-16 max-sm:pt-2">
-            <aside className="sticky top-[68px] self-start max-sm:hidden flex flex-col gap-2">
+            <aside data-tour="linkedin-profile" className="sticky top-[68px] self-start max-sm:hidden flex flex-col gap-2">
                 <motion.div
                     initial={{ opacity: 0 }}
                     animate={{ opacity: 1 }}
@@ -169,7 +169,7 @@ const Content = ({ query, onQueryChange, activeSection, onSectionChange }: Conte
                 </div>
             </aside>
 
-            <div className="min-w-0 max-sm:w-full">
+            <div data-tour="linkedin-feed" className="min-w-0 max-sm:w-full">
                 <motion.div
                     initial={{ opacity: 0, y: -20 }}
                     animate={{ opacity: 1, y: 0 }}

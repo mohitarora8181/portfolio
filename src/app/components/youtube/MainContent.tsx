@@ -36,7 +36,7 @@ const MainContent: React.FC<MainContentProps> = ({ sidebarOpen, activeFilter, on
                 onChange={onFilterChange}
                 sidebarOpen={sidebarOpen}
             />
-            <section className="grid grid-cols-3 gap-x-4 gap-y-8 p-5 max-lg:grid-cols-2 max-sm:grid-cols-1">
+            <section data-tour="youtube-grid" className="grid grid-cols-3 gap-x-4 gap-y-8 p-5 max-lg:grid-cols-2 max-sm:grid-cols-1">
                 {visibleVideos.map((video) => (
                     <VideoCard key={video.id} video={video} />
                 ))}

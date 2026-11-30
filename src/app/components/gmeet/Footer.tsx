@@ -120,7 +120,7 @@ const Footer: React.FC<FooterProps> = ({
                     <span className="truncate">{gmeetProfile.meetingCode}</span>
                 </div>
 
-                <div className="flex items-center gap-3 max-sm:w-full max-sm:justify-center max-sm:gap-1.5">
+                <div data-tour="gmeet-controls" className="flex items-center gap-3 max-sm:w-full max-sm:justify-center max-sm:gap-1.5">
                     {centerControls.slice(0, 5).map((control) => (
                         <button
                             key={control.label}
@@ -147,7 +147,7 @@ const Footer: React.FC<FooterProps> = ({
                     </button>
                 </div>
 
-                <div className="flex items-center justify-end gap-1 max-lg:justify-center max-sm:w-full">
+                <div data-tour="gmeet-panels" className="flex items-center justify-end gap-1 max-lg:justify-center max-sm:w-full">
                     {rightControls.map((control) => (
                         <button
                             key={control.label}

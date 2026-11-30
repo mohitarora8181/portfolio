@@ -5,6 +5,8 @@ import Footer from '../components/gmeet/Footer'
 import VideoTiles from '../components/gmeet/VideoTiles'
 import Sidebar from '../components/gmeet/Sidebar'
 import { defaultGmeetTopic } from '../components/gmeet/gmeetPortfolio'
+import { ProductTour } from '../components/tour/ProductTour'
+import { GMEET_TOUR_KEY, gmeetTourSteps } from '../components/tour/tours'
 import type { GmeetPanel, GmeetTopic } from '../components/gmeet/gmeetPortfolio'
 
 const Page = () => {
@@ -43,6 +45,13 @@ const Page = () => {
                 onToggleMic={() => setMicOn((value) => !value)}
                 onToggleCamera={() => setCameraOn((value) => !value)}
                 onToggleHand={() => setHandRaised((value) => !value)}
+            />
+            <ProductTour
+                storageKey={GMEET_TOUR_KEY}
+                steps={gmeetTourSteps}
+                delayMs={500}
+                popoverClass="portfolio-tour-dark"
+                buttonClassName="fixed bottom-28 left-6 z-[80] flex cursor-pointer items-center gap-2 rounded-full border border-white/12 bg-[#1b1f27] px-4 py-2.5 text-sm font-semibold text-white shadow-md hover:bg-[#242a35]"
             />
         </div>
     )

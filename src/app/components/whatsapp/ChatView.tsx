@@ -39,7 +39,7 @@ const ChatView: React.FC<ChatViewProps> = ({ selectedChat, setSelectedChat }) =>
 
     if (!selectedChat) {
         return (
-            <section className="flex h-full w-full flex-col items-center justify-center bg-[#f7f5f3] px-8 text-center">
+            <section data-tour="whatsapp-thread" className="flex h-full w-full flex-col items-center justify-center bg-[#f7f5f3] px-8 text-center">
                 <div className="grid h-24 w-24 place-items-center rounded-full bg-[#e2f0ed]">
                     <img src={whatsappProfile.avatar} alt="" className="h-20 w-20 rounded-full object-cover" />
                 </div>
@@ -57,6 +57,7 @@ const ChatView: React.FC<ChatViewProps> = ({ selectedChat, setSelectedChat }) =>
 
     return (
         <motion.div
+            data-tour="whatsapp-thread"
             className="w-full h-full flex flex-col bg-[#efeae2]"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}

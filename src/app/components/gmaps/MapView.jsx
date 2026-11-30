@@ -87,6 +87,7 @@ export default function MapView({ sections, activeSection, flyTarget, onMarkerCl
   return (
     <MapContainer
       className="map"
+      data-tour="maps-map"
       center={home.coords}
       zoom={home.zoom}
       zoomControl={false}

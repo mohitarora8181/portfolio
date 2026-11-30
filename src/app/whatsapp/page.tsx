@@ -5,6 +5,8 @@ import Chats from '../components/whatsapp/Chats'
 import ChatView from '../components/whatsapp/ChatView'
 import type { Chat } from '../components/whatsapp/Chats'
 import { portfolioChats } from '../components/whatsapp/whatsappPortfolio'
+import { ProductTour } from '../components/tour/ProductTour'
+import { WHATSAPP_TOUR_KEY, whatsappTourSteps } from '../components/tour/tours'
 
 const Page = () => {
     const [selectedChat, setSelectedChat] = useState<Chat | null>(portfolioChats[0] ?? null);
@@ -44,6 +46,7 @@ const Page = () => {
                     </div>
                 </div>
             </div>
+            <ProductTour storageKey={WHATSAPP_TOUR_KEY} steps={whatsappTourSteps} delayMs={500} />
         </div>
     )
 }
