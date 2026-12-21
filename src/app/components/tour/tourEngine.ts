@@ -13,6 +13,14 @@ type TourOptions = {
 };
 
 let activeTour: { destroy: () => void } | null = null;
+let startToken = 0;
+
+export const stopProductTour = () => {
+  startToken += 1;
+  const tour = activeTour;
+  activeTour = null;
+  tour?.destroy();
+};
 
 export const hasSeenTour = (storageKey: string) => {
   try {
@@ -37,8 +45,11 @@ export const startProductTour = async ({
   doneBtnText = "Got it",
 }: TourOptions) => {
   if (typeof window === "undefined" || !steps.length) return;
+  if (window.location.pathname !== "/") return;
 
+  const token = ++startToken;
   const { driver } = await import("driver.js");
+  if (token !== startToken) return;
 
   activeTour?.destroy();
 

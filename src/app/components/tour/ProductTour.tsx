@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { HelpOutline } from "@mui/icons-material";
-import { hasSeenTour, startProductTour, type TourStep } from "./tourEngine";
+import { hasSeenTour, startProductTour, stopProductTour, type TourStep } from "./tourEngine";
 
 type ProductTourProps = {
   storageKey: string;
@@ -38,6 +38,7 @@ export function ProductTour({
 
   useEffect(() => {
     if (!autoStart) return;
+    if (window.location.pathname !== "/") return;
 
     const params = new URLSearchParams(window.location.search);
     const forceTour = params.has("tour");
@@ -52,6 +53,7 @@ export function ProductTour({
     return () => {
       cancelled = true;
       window.clearTimeout(timer);
+      stopProductTour();
     };
   }, [autoStart, delayMs, storageKey]);
 
