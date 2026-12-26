@@ -121,8 +121,24 @@ html[data-theme="dark"] .app-youtube .bg-black {
   color: #0f0f0f !important;
 }
 
-html[data-theme="dark"] .app-youtube .text-black {
+html[data-theme="dark"] .app-youtube .text-black,
+html[data-theme="dark"] .app-youtube .text-gray-900,
+html[data-theme="dark"] .app-youtube .text-gray-800 {
   color: #f1f1f1 !important;
+}
+
+html[data-theme="dark"] .app-youtube [data-tour="youtube-sidebar"],
+html[data-theme="dark"] .app-youtube [data-tour="youtube-sidebar"] button {
+  color: #f1f1f1 !important;
+}
+
+html[data-theme="dark"] .app-youtube [data-tour="youtube-sidebar"] .bg-\[\#e8e8e8\] {
+  background-color: #272727 !important;
+  color: #f1f1f1 !important;
+}
+
+html[data-theme="dark"] .app-youtube [data-tour="youtube-sidebar"] .hover\:bg-gray-100:hover {
+  background-color: #222222 !important;
 }
 
 html[data-theme="dark"] .app-youtube .text-gray-500,
@@ -474,8 +490,22 @@ html[data-theme="dark"] .app-linkedin .border-black {
 
 html[data-theme="dark"] .app-linkedin .text-black,
 html[data-theme="dark"] .app-linkedin .text-gray-900,
-html[data-theme="dark"] .app-linkedin .text-gray-800 {
+html[data-theme="dark"] .app-linkedin .text-gray-800,
+html[data-theme="dark"] .app-linkedin .text-\[rgb\(0\,0\,0\,0\.9\)\] {
   color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-linkedin [data-tour="linkedin-profile"] .bg-\[\#eaf4ff\] {
+  background-color: rgba(112, 181, 249, 0.16) !important;
+  color: #70b5f9 !important;
+}
+
+html[data-theme="dark"] .app-linkedin [data-tour="linkedin-profile"] .hover\:bg-\[rgba\(0\,0\,0\,0\.08\)\]:hover {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+html[data-theme="dark"] .app-linkedin .hover\:bg-gray-50:hover {
+  background-color: #293138 !important;
 }
 
 html[data-theme="dark"] .app-linkedin .text-gray-500,
