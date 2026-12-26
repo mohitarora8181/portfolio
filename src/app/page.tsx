@@ -19,6 +19,7 @@ import {
   WorkOutline,
 } from "@mui/icons-material";
 import { ProductTour } from "@/src/app/components/tour/ProductTour";
+import { ResumeButton } from "@/src/app/components/ResumeButton";
 import { HOME_TOUR_KEY, homeTourSteps } from "@/src/app/components/tour/tours";
 import { startProductTour } from "@/src/app/components/tour/tourEngine";
 import {
@@ -428,17 +429,7 @@ export default function Home() {
           </div>
         </motion.div>
 
-        <motion.a
-          href={data.meta.resume_url}
-          target="_blank"
-          data-tour="home-resume"
-          initial={{ opacity: 0, y: 18 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.9 }}
-          className="absolute bottom-6 right-6 cursor-pointer rounded-full bg-[#d3e3fd] px-5 py-3 text-sm font-semibold text-[#0b316f] shadow-md hover:bg-[#c2d7fb] max-sm:hidden"
-        >
-          View Resume
-        </motion.a>
+        <ResumeButton href={data.meta.resume_url} theme={themeKey} />
         <ProductTour
           storageKey={HOME_TOUR_KEY}
           steps={homeTourSteps}
