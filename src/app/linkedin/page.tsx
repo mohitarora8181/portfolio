@@ -10,7 +10,7 @@ const Page = () => {
     const [activeSection, setActiveSection] = useState<LinkedInSection>('All')
 
     return (
-        <div className='w-full min-h-screen bg-[#f4f2ee] max-sm:overflow-x-hidden max-sm:relative'>
+        <div className='app-linkedin w-full min-h-screen bg-[#f4f2ee] max-sm:overflow-x-hidden max-sm:relative'>
             <Navbar query={query} onQueryChange={setQuery} />
             <div className='w-full'>
                 <Content

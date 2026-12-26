@@ -1,0 +1,699 @@
+/* ==========================================================================
+   Global Portfolio Theme Overrides (light | sepia | dark)
+   Applied via html[data-theme="..."] synced from ThemeProvider & home page.
+   ========================================================================== */
+
+/* ---------- Global base surfaces ---------- */
+html[data-theme="light"] {
+  --background: #ffffff;
+  --foreground: #202124;
+  color-scheme: light;
+}
+
+html[data-theme="sepia"] {
+  --background: #f4ecd8;
+  --foreground: #2b2118;
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  --background: #0f1115;
+  --foreground: #e8eaed;
+  color-scheme: dark;
+}
+
+html[data-theme="sepia"] body {
+  background: #f4ecd8;
+  color: #2b2118;
+}
+
+html[data-theme="dark"] body {
+  background: #0f1115;
+  color: #e8eaed;
+}
+
+/* ==========================================================================
+   YOUTUBE (/youtube) — naturally light
+   ========================================================================== */
+html[data-theme="sepia"] .app-youtube {
+  background-color: #f4ecd8 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-youtube .bg-white,
+html[data-theme="sepia"] .app-youtube main > div,
+html[data-theme="sepia"] .app-youtube [data-tour="youtube-nav"],
+html[data-theme="sepia"] .app-youtube input {
+  background-color: #fff8e7 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-youtube aside,
+html[data-theme="sepia"] .app-youtube [data-tour="youtube-filters"] {
+  background-color: #f4ecd8 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-youtube .bg-\[\#f0f0f0\],
+html[data-theme="sepia"] .app-youtube .bg-\[\#f2f2f2\],
+html[data-theme="sepia"] .app-youtube .bg-gray-100,
+html[data-theme="sepia"] .app-youtube .bg-gray-200 {
+  background-color: #eadec0 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-youtube .text-black {
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-youtube .text-gray-500,
+html[data-theme="sepia"] .app-youtube .text-gray-600,
+html[data-theme="sepia"] .app-youtube .text-gray-700,
+html[data-theme="sepia"] .app-youtube .text-\[\#606060\] {
+  color: #765f44 !important;
+}
+
+html[data-theme="sepia"] .app-youtube .border-\[\#c6c6c6\],
+html[data-theme="sepia"] .app-youtube .border-gray-200,
+html[data-theme="sepia"] .app-youtube .border-gray-300 {
+  border-color: #dbc9a4 !important;
+}
+
+html[data-theme="sepia"] .app-youtube .hover\:bg-gray-200:hover,
+html[data-theme="sepia"] .app-youtube .hover\:bg-\[\#f2f2f2\]:hover,
+html[data-theme="sepia"] .app-youtube .hover\:bg-\[\#f8f8f8\]:hover {
+  background-color: #e4d4b2 !important;
+}
+
+html[data-theme="dark"] .app-youtube {
+  background-color: #0f0f0f !important;
+  color: #f1f1f1 !important;
+}
+
+html[data-theme="dark"] .app-youtube .bg-white,
+html[data-theme="dark"] .app-youtube main > div,
+html[data-theme="dark"] .app-youtube [data-tour="youtube-nav"],
+html[data-theme="dark"] .app-youtube [data-tour="youtube-filters"],
+html[data-theme="dark"] .app-youtube aside {
+  background-color: #0f0f0f !important;
+  color: #f1f1f1 !important;
+}
+
+html[data-theme="dark"] .app-youtube input {
+  background-color: #121212 !important;
+  color: #f1f1f1 !important;
+}
+
+html[data-theme="dark"] .app-youtube input::placeholder {
+  color: #aaaaaa !important;
+}
+
+html[data-theme="dark"] .app-youtube .bg-\[\#f0f0f0\],
+html[data-theme="dark"] .app-youtube .bg-\[\#f2f2f2\],
+html[data-theme="dark"] .app-youtube .bg-gray-100,
+html[data-theme="dark"] .app-youtube .bg-gray-200 {
+  background-color: #272727 !important;
+  color: #f1f1f1 !important;
+}
+
+html[data-theme="dark"] .app-youtube .bg-black {
+  background-color: #f1f1f1 !important;
+  color: #0f0f0f !important;
+}
+
+html[data-theme="dark"] .app-youtube .text-black {
+  color: #f1f1f1 !important;
+}
+
+html[data-theme="dark"] .app-youtube .text-gray-500,
+html[data-theme="dark"] .app-youtube .text-gray-600,
+html[data-theme="dark"] .app-youtube .text-gray-700,
+html[data-theme="dark"] .app-youtube .text-\[\#606060\] {
+  color: #aaaaaa !important;
+}
+
+html[data-theme="dark"] .app-youtube .border-\[\#c6c6c6\],
+html[data-theme="dark"] .app-youtube .border-gray-200,
+html[data-theme="dark"] .app-youtube .border-gray-300 {
+  border-color: rgba(255, 255, 255, 0.16) !important;
+}
+
+html[data-theme="dark"] .app-youtube .hover\:bg-gray-200:hover,
+html[data-theme="dark"] .app-youtube .hover\:bg-\[\#f2f2f2\]:hover,
+html[data-theme="dark"] .app-youtube .hover\:bg-\[\#f8f8f8\]:hover {
+  background-color: #303030 !important;
+}
+
+html[data-theme="dark"] .app-youtube img[alt="YouTube Logo"] {
+  filter: invert(1) hue-rotate(180deg) brightness(1.1);
+}
+
+/* ==========================================================================
+   WHATSAPP (/whatsapp) — naturally light
+   ========================================================================== */
+html[data-theme="sepia"] .app-whatsapp {
+  background-color: #e9dcc0 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-whatsapp .bg-\[\#F7F5F3\],
+html[data-theme="sepia"] .app-whatsapp .bg-\[\#f7f5f3\],
+html[data-theme="sepia"] .app-whatsapp .bg-white,
+html[data-theme="sepia"] .app-whatsapp .bg-\[\#FFFFFF\],
+html[data-theme="sepia"] .app-whatsapp [data-tour="whatsapp-chats"] {
+  background-color: #fff8e7 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-whatsapp .bg-\[\#f0f2f5\],
+html[data-theme="sepia"] .app-whatsapp aside {
+  background-color: #f3e8cf !important;
+  border-color: #dbc9a4 !important;
+}
+
+html[data-theme="sepia"] .app-whatsapp .bg-\[\#efeae2\] {
+  background-color: #efe3c8 !important;
+}
+
+html[data-theme="sepia"] .app-whatsapp .text-gray-500,
+html[data-theme="sepia"] .app-whatsapp .text-gray-600,
+html[data-theme="sepia"] .app-whatsapp .text-\[\#667781\],
+html[data-theme="sepia"] .app-whatsapp .text-\[\#54656f\],
+html[data-theme="sepia"] .app-whatsapp .text-\[\#8696a0\] {
+  color: #765f44 !important;
+}
+
+html[data-theme="sepia"] .app-whatsapp .text-\[\#41525d\] {
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-whatsapp .border-gray-100,
+html[data-theme="sepia"] .app-whatsapp .border-gray-300,
+html[data-theme="sepia"] .app-whatsapp .border-\[\#e9edef\] {
+  border-color: #dbc9a4 !important;
+}
+
+html[data-theme="sepia"] .app-whatsapp .hover\:bg-gray-100:hover,
+html[data-theme="sepia"] .app-whatsapp .bg-gray-100 {
+  background-color: #eadec0 !important;
+}
+
+html[data-theme="dark"] .app-whatsapp {
+  background-color: #0b141a !important;
+  color: #e9edef !important;
+}
+
+html[data-theme="dark"] .app-whatsapp > div {
+  background-color: #111b21 !important;
+}
+
+html[data-theme="dark"] .app-whatsapp .bg-\[\#F7F5F3\],
+html[data-theme="dark"] .app-whatsapp .bg-\[\#f7f5f3\],
+html[data-theme="dark"] .app-whatsapp [data-tour="whatsapp-chats"] {
+  background-color: #111b21 !important;
+  color: #e9edef !important;
+}
+
+html[data-theme="dark"] .app-whatsapp .bg-white,
+html[data-theme="dark"] .app-whatsapp .bg-\[\#FFFFFF\] {
+  background-color: #202c33 !important;
+  color: #e9edef !important;
+}
+
+html[data-theme="dark"] .app-whatsapp .bg-white\/90 {
+  background-color: rgba(24, 34, 41, 0.92) !important;
+  color: #8696a0 !important;
+}
+
+html[data-theme="dark"] .app-whatsapp .bg-\[\#f0f2f5\],
+html[data-theme="dark"] .app-whatsapp aside:first-of-type {
+  background-color: #202c33 !important;
+  border-color: #2a3942 !important;
+  color: #e9edef !important;
+}
+
+html[data-theme="dark"] .app-whatsapp .bg-\[\#efeae2\] {
+  background-color: #0b141a !important;
+  background-blend-mode: overlay;
+}
+
+html[data-theme="dark"] .app-whatsapp .bg-\[\#d9fdd3\] {
+  background-color: #005c4b !important;
+  color: #e9edef !important;
+}
+
+html[data-theme="dark"] .app-whatsapp .bg-\[\#e7fce3\] {
+  background-color: #0a332c !important;
+  color: #00a884 !important;
+}
+
+html[data-theme="dark"] .app-whatsapp .bg-gray-100,
+html[data-theme="dark"] .app-whatsapp .hover\:bg-gray-100:hover,
+html[data-theme="dark"] .app-whatsapp .hover\:bg-\[\#f0f2f5\]:hover,
+html[data-theme="dark"] .app-whatsapp .hover\:bg-\[\#e9edef\]:hover {
+  background-color: #2a3942 !important;
+}
+
+html[data-theme="dark"] .app-whatsapp .text-\[\#41525d\],
+html[data-theme="dark"] .app-whatsapp .text-black,
+html[data-theme="dark"] .app-whatsapp h1,
+html[data-theme="dark"] .app-whatsapp h2 {
+  color: #e9edef !important;
+}
+
+html[data-theme="dark"] .app-whatsapp .text-gray-500,
+html[data-theme="dark"] .app-whatsapp .text-gray-600,
+html[data-theme="dark"] .app-whatsapp .text-\[\#667781\],
+html[data-theme="dark"] .app-whatsapp .text-\[\#54656f\],
+html[data-theme="dark"] .app-whatsapp .text-\[\#8696a0\] {
+  color: #8696a0 !important;
+}
+
+html[data-theme="dark"] .app-whatsapp .border-gray-100,
+html[data-theme="dark"] .app-whatsapp .border-gray-200,
+html[data-theme="dark"] .app-whatsapp .border-gray-300,
+html[data-theme="dark"] .app-whatsapp .border-\[\#e9edef\] {
+  border-color: #2a3942 !important;
+}
+
+html[data-theme="dark"] .app-whatsapp input {
+  color: #e9edef !important;
+}
+
+html[data-theme="dark"] .app-whatsapp input::placeholder {
+  color: #8696a0 !important;
+}
+
+html[data-theme="dark"] .app-whatsapp svg[style*="color"],
+html[data-theme="dark"] .app-whatsapp .MuiSvgIcon-root {
+  color: #aebac1;
+}
+
+/* ==========================================================================
+   SPOTIFY (/spotify) — naturally dark
+   ========================================================================== */
+html[data-theme="light"] .app-spotify {
+  background-color: #f6f7f9 !important;
+  color: #111827 !important;
+}
+
+html[data-theme="light"] .app-spotify .bg-black {
+  background-color: #f6f7f9 !important;
+  color: #111827 !important;
+}
+
+html[data-theme="light"] .app-spotify .bg-\[\#121212\],
+html[data-theme="light"] .app-spotify .bg-\[\#181818\],
+html[data-theme="light"] .app-spotify .bg-\[\#1f1f1f\] {
+  background-color: #ffffff !important;
+  color: #111827 !important;
+  border-color: #e5e7eb !important;
+}
+
+html[data-theme="light"] .app-spotify .bg-\[\#282828\],
+html[data-theme="light"] .app-spotify .bg-\[\#2a2a2a\] {
+  background-color: #eceef2 !important;
+  color: #111827 !important;
+}
+
+html[data-theme="light"] .app-spotify .border-\[\#282828\] {
+  border-color: #e5e7eb !important;
+}
+
+html[data-theme="light"] .app-spotify .text-white {
+  color: #111827 !important;
+}
+
+html[data-theme="light"] .app-spotify .text-gray-300,
+html[data-theme="light"] .app-spotify .text-gray-400,
+html[data-theme="light"] .app-spotify .text-\[\#b3b3b3\] {
+  color: #4b5563 !important;
+}
+
+html[data-theme="light"] .app-spotify input {
+  color: #111827 !important;
+}
+
+html[data-theme="light"] .app-spotify input::placeholder {
+  color: #6b7280 !important;
+}
+
+html[data-theme="light"] .app-spotify svg[fill="white"] {
+  fill: #111827 !important;
+}
+
+html[data-theme="light"] .app-spotify [data-tour="spotify-player"] {
+  background-color: #ffffff !important;
+  border-top-color: #e5e7eb !important;
+}
+
+html[data-theme="light"] .app-spotify [data-tour="spotify-player"] .bg-white {
+  background-color: #1db954 !important;
+}
+
+html[data-theme="light"] .app-spotify [data-tour="spotify-player"] .text-black {
+  color: #ffffff !important;
+}
+
+html[data-theme="sepia"] .app-spotify {
+  background-color: #f4ecd8 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-spotify .bg-black {
+  background-color: #efe3c8 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-spotify .bg-\[\#121212\],
+html[data-theme="sepia"] .app-spotify .bg-\[\#181818\],
+html[data-theme="sepia"] .app-spotify .bg-\[\#1f1f1f\] {
+  background-color: #fff8e7 !important;
+  color: #2b2118 !important;
+  border-color: #dbc9a4 !important;
+}
+
+html[data-theme="sepia"] .app-spotify .bg-\[\#282828\],
+html[data-theme="sepia"] .app-spotify .bg-\[\#2a2a2a\] {
+  background-color: #eadec0 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-spotify .border-\[\#282828\] {
+  border-color: #dbc9a4 !important;
+}
+
+html[data-theme="sepia"] .app-spotify .text-white {
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-spotify .text-gray-300,
+html[data-theme="sepia"] .app-spotify .text-gray-400,
+html[data-theme="sepia"] .app-spotify .text-\[\#b3b3b3\] {
+  color: #765f44 !important;
+}
+
+html[data-theme="sepia"] .app-spotify input {
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-spotify input::placeholder {
+  color: #765f44 !important;
+}
+
+html[data-theme="sepia"] .app-spotify svg[fill="white"] {
+  fill: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-spotify [data-tour="spotify-player"] {
+  background-color: #fff8e7 !important;
+  border-top-color: #dbc9a4 !important;
+}
+
+html[data-theme="sepia"] .app-spotify [data-tour="spotify-player"] .bg-white {
+  background-color: #1db954 !important;
+}
+
+/* ==========================================================================
+   LINKEDIN (/linkedin) — naturally light
+   ========================================================================== */
+html[data-theme="sepia"] .app-linkedin {
+  background-color: #efe4cb !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-linkedin .bg-white,
+html[data-theme="sepia"] .app-linkedin .bg-\[\#fff\] {
+  background-color: #fff8e7 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-linkedin .border-gray-200,
+html[data-theme="sepia"] .app-linkedin .border-gray-300 {
+  border-color: #dbc9a4 !important;
+}
+
+html[data-theme="sepia"] .app-linkedin .text-black {
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-linkedin .text-gray-500,
+html[data-theme="sepia"] .app-linkedin .text-gray-600,
+html[data-theme="sepia"] .app-linkedin .text-gray-700 {
+  color: #765f44 !important;
+}
+
+html[data-theme="dark"] .app-linkedin {
+  background-color: #000000 !important;
+  color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-linkedin .bg-white,
+html[data-theme="dark"] .app-linkedin .bg-\[\#fff\],
+html[data-theme="dark"] .app-linkedin .bg-\[\#f4f2ee\] {
+  background-color: #1b1f23 !important;
+  color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-linkedin .bg-gray-100,
+html[data-theme="dark"] .app-linkedin .hover\:bg-gray-100:hover,
+html[data-theme="dark"] .app-linkedin .hover\:bg-gray-200:hover {
+  background-color: #293138 !important;
+}
+
+html[data-theme="dark"] .app-linkedin .border-gray-100,
+html[data-theme="dark"] .app-linkedin .border-gray-200,
+html[data-theme="dark"] .app-linkedin .border-gray-300,
+html[data-theme="dark"] .app-linkedin .border-\[rgb\(0\,0\,0\,0\.3\)\] {
+  border-color: #38434f !important;
+}
+
+html[data-theme="dark"] .app-linkedin .border-black {
+  border-color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-linkedin .text-black,
+html[data-theme="dark"] .app-linkedin .text-gray-900,
+html[data-theme="dark"] .app-linkedin .text-gray-800 {
+  color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-linkedin .text-gray-500,
+html[data-theme="dark"] .app-linkedin .text-gray-600,
+html[data-theme="dark"] .app-linkedin .text-gray-700,
+html[data-theme="dark"] .app-linkedin .text-\[rgb\(0\,0\,0\,0\.6\)\] {
+  color: #a8b3c1 !important;
+}
+
+html[data-theme="dark"] .app-linkedin svg[fill="rgb(0 0 0/.9)"] {
+  fill: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-linkedin input {
+  color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-linkedin input::placeholder {
+  color: #9aa5b1 !important;
+}
+
+/* ==========================================================================
+   GOOGLE MEET (/gmeet) — naturally dark
+   ========================================================================== */
+html[data-theme="light"] .app-gmeet,
+html[data-theme="light"] .app-gmeet [data-tour="gmeet-stage"],
+html[data-theme="light"] .app-gmeet [data-tour="gmeet-stage"] > div > section {
+  background-color: #f8fafd !important;
+  color: #202124 !important;
+}
+
+html[data-theme="light"] .app-gmeet .bg-\[\#2b2f31\],
+html[data-theme="light"] .app-gmeet .bg-\[\#202124\],
+html[data-theme="light"] .app-gmeet .bg-\[\#3c4043\] {
+  background-color: #ffffff !important;
+  color: #202124 !important;
+}
+
+html[data-theme="light"] .app-gmeet .ring-white\/10 {
+  --tw-ring-color: rgba(32, 33, 36, 0.12) !important;
+}
+
+html[data-theme="light"] .app-gmeet .text-white {
+  color: #202124 !important;
+}
+
+html[data-theme="light"] .app-gmeet .bg-black\/25 {
+  background-color: rgba(32, 33, 36, 0.08) !important;
+  color: #202124 !important;
+}
+
+html[data-theme="light"] .app-gmeet .text-white\/70,
+html[data-theme="light"] .app-gmeet .text-white\/80,
+html[data-theme="light"] .app-gmeet .text-gray-300,
+html[data-theme="light"] .app-gmeet .text-gray-400 {
+  color: #5f6368 !important;
+}
+
+html[data-theme="light"] .app-gmeet .bg-\[\#ea4335\],
+html[data-theme="light"] .app-gmeet .bg-\[\#ea4335\] svg {
+  color: #ffffff !important;
+}
+
+html[data-theme="sepia"] .app-gmeet,
+html[data-theme="sepia"] .app-gmeet [data-tour="gmeet-stage"],
+html[data-theme="sepia"] .app-gmeet [data-tour="gmeet-stage"] > div > section {
+  background-color: #f4ecd8 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-gmeet .bg-\[\#2b2f31\],
+html[data-theme="sepia"] .app-gmeet .bg-\[\#202124\],
+html[data-theme="sepia"] .app-gmeet .bg-\[\#3c4043\] {
+  background-color: #fff8e7 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-gmeet .ring-white\/10 {
+  --tw-ring-color: rgba(118, 95, 68, 0.24) !important;
+}
+
+html[data-theme="sepia"] .app-gmeet .text-white {
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-gmeet .bg-black\/25 {
+  background-color: rgba(118, 95, 68, 0.14) !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-gmeet .text-white\/70,
+html[data-theme="sepia"] .app-gmeet .text-white\/80,
+html[data-theme="sepia"] .app-gmeet .text-gray-300,
+html[data-theme="sepia"] .app-gmeet .text-gray-400 {
+  color: #765f44 !important;
+}
+
+html[data-theme="sepia"] .app-gmeet .bg-\[\#ea4335\],
+html[data-theme="sepia"] .app-gmeet .bg-\[\#ea4335\] svg {
+  color: #ffffff !important;
+}
+
+/* ==========================================================================
+   GOOGLE MAPS (/maps) — naturally light
+   ========================================================================== */
+html[data-theme="sepia"] .app-maps .leaflet-tile-pane {
+  filter: sepia(0.45) contrast(0.96) brightness(0.96);
+}
+
+html[data-theme="sepia"] .app-maps .search-pill,
+html[data-theme="sepia"] .app-maps .chips-wrap,
+html[data-theme="sepia"] .app-maps .panel,
+html[data-theme="sepia"] .app-maps .suggestions,
+html[data-theme="sepia"] .app-maps .about-card,
+html[data-theme="sepia"] .app-maps .exp-card,
+html[data-theme="sepia"] .app-maps .project-card,
+html[data-theme="sepia"] .app-maps .skill-group,
+html[data-theme="sepia"] .app-maps .school,
+html[data-theme="sepia"] .app-maps .ach-card,
+html[data-theme="sepia"] .app-maps .chip-btn {
+  background: #fff8e7 !important;
+  border-color: #dbc9a4 !important;
+  color: #2b2118 !important;
+}
+
+html[data-theme="sepia"] .app-maps .search-pill input,
+html[data-theme="sepia"] .app-maps .detail-head h2,
+html[data-theme="sepia"] .app-maps .exp-role,
+html[data-theme="sepia"] .app-maps .project-name {
+  color: #2b2118 !important;
+}
+
+html[data-theme="dark"] .app-maps {
+  background: #202124 !important;
+  color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-maps .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.92);
+}
+
+html[data-theme="dark"] .app-maps .search-pill,
+html[data-theme="dark"] .app-maps .chips-wrap,
+html[data-theme="dark"] .app-maps .panel,
+html[data-theme="dark"] .app-maps .suggestions,
+html[data-theme="dark"] .app-maps .about-card,
+html[data-theme="dark"] .app-maps .exp-card,
+html[data-theme="dark"] .app-maps .project-card,
+html[data-theme="dark"] .app-maps .skill-group,
+html[data-theme="dark"] .app-maps .school,
+html[data-theme="dark"] .app-maps .ach-card,
+html[data-theme="dark"] .app-maps .oss-list li,
+html[data-theme="dark"] .app-maps .contact-list li {
+  background: #202124 !important;
+  border-color: #3c4043 !important;
+  color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-maps .chip-btn {
+  background: #292a2d !important;
+  border-color: #3c4043 !important;
+  color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-maps .chip-btn:hover,
+html[data-theme="dark"] .app-maps .chip-active {
+  background: #174ea6 !important;
+  border-color: #8ab4f8 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .app-maps .search-pill input,
+html[data-theme="dark"] .app-maps .detail-head h2,
+html[data-theme="dark"] .app-maps .exp-role,
+html[data-theme="dark"] .app-maps .project-name,
+html[data-theme="dark"] .app-maps .school-degree,
+html[data-theme="dark"] .app-maps .ach-title,
+html[data-theme="dark"] .app-maps .oss-name,
+html[data-theme="dark"] .app-maps .stars-num,
+html[data-theme="dark"] .app-maps .suggestion-label {
+  color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-maps .detail-rating,
+html[data-theme="dark"] .app-maps .detail-sub,
+html[data-theme="dark"] .app-maps .exp-company,
+html[data-theme="dark"] .app-maps .exp-place,
+html[data-theme="dark"] .app-maps .project-date,
+html[data-theme="dark"] .app-maps .school-name,
+html[data-theme="dark"] .app-maps .ach-meta,
+html[data-theme="dark"] .app-maps .suggestion-sub,
+html[data-theme="dark"] .app-maps .about-card p,
+html[data-theme="dark"] .app-maps .project-desc {
+  color: #9aa0a6 !important;
+}
+
+html[data-theme="dark"] .app-maps .chip {
+  background: #303134 !important;
+  color: #e8eaed !important;
+}
+
+html[data-theme="dark"] .app-maps .detail-head,
+html[data-theme="dark"] .app-maps .fact-list li {
+  border-color: #3c4043 !important;
+}
+
+html[data-theme="dark"] .app-maps .pill-btn,
+html[data-theme="dark"] .app-maps .chip-arrow {
+  color: #9aa0a6 !important;
+}
+
+html[data-theme="dark"] .app-maps .pill-btn:hover,
+html[data-theme="dark"] .app-maps .chip-arrow:hover,
+html[data-theme="dark"] .app-maps .suggestions button:hover {
+  background: #303134 !important;
+}
+
+html[data-theme="dark"] .app-maps .leaflet-control-attribution {
+  background: rgba(32, 33, 36, 0.85) !important;
+  color: #9aa0a6 !important;
+}

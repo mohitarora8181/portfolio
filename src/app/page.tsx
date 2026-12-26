@@ -20,6 +20,7 @@ import {
 } from "@mui/icons-material";
 import { ProductTour } from "@/src/app/components/tour/ProductTour";
 import { ResumeButton } from "@/src/app/components/ResumeButton";
+import { useTheme, type ThemeKey } from "@/src/app/components/ThemeProvider";
 import { HOME_TOUR_KEY, homeTourSteps } from "@/src/app/components/tour/tours";
 import { startProductTour } from "@/src/app/components/tour/tourEngine";
 import {
@@ -94,18 +95,10 @@ const themes = {
   },
 };
 
-type ThemeKey = keyof typeof themes;
-const THEME_STORAGE_KEY = "portfolio:selected-theme";
-
-const isThemeKey = (value: string | null): value is ThemeKey => (
-  Boolean(value && value in themes)
-);
-
 export default function Home() {
   const [data, setData] = useState<PortfolioData | null>(() => getLoadedPortfolioData());
   const [query, setQuery] = useState("");
-  const [themeKey, setThemeKey] = useState<ThemeKey>("light");
-  const [themeReady, setThemeReady] = useState(false);
+  const { themeKey, selectTheme } = useTheme();
   const pointerX = useMotionValue(0);
   const pointerY = useMotionValue(0);
   const cursorX = useMotionValue(0);
@@ -124,24 +117,6 @@ export default function Home() {
   useEffect(() => {
     setData(getLoadedPortfolioData());
   }, []);
-
-  useEffect(() => {
-    const savedTheme = window.localStorage.getItem(THEME_STORAGE_KEY);
-    if (isThemeKey(savedTheme)) {
-      setThemeKey(savedTheme);
-    }
-    setThemeReady(true);
-  }, []);
-
-  useEffect(() => {
-    if (!themeReady) return;
-    window.localStorage.setItem(THEME_STORAGE_KEY, themeKey);
-  }, [themeKey, themeReady]);
-
-  const selectTheme = (key: ThemeKey) => {
-    setThemeKey(key);
-    window.localStorage.setItem(THEME_STORAGE_KEY, key);
-  };
 
   const filteredApps = useMemo(() => {
     if (!data) return [];

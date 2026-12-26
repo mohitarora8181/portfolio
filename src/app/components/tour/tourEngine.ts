@@ -41,11 +41,17 @@ export const markTourSeen = (storageKey: string) => {
 export const startProductTour = async ({
   steps,
   storageKey,
-  popoverClass = "portfolio-tour",
+  popoverClass,
   doneBtnText = "Got it",
 }: TourOptions) => {
   if (typeof window === "undefined" || !steps.length) return;
   if (window.location.pathname !== "/") return;
+
+  const resolvedPopoverClass =
+    popoverClass ??
+    (document.documentElement.dataset.theme === "dark"
+      ? "portfolio-tour-dark"
+      : "portfolio-tour");
 
   const token = ++startToken;
   const { driver } = await import("driver.js");
@@ -63,7 +69,7 @@ export const startProductTour = async ({
     overlayOpacity: 0.68,
     stagePadding: 10,
     stageRadius: 14,
-    popoverClass,
+    popoverClass: resolvedPopoverClass,
     nextBtnText: "Next",
     prevBtnText: "Back",
     doneBtnText,

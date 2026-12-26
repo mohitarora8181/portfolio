@@ -19,7 +19,7 @@ const Page = () => {
     };
 
     return (
-        <div className='h-dvh w-full overflow-hidden bg-[#202124]'>
+        <div className='app-gmeet h-dvh w-full overflow-hidden bg-[#202124]'>
             <VideoTiles
                 activePanel={activePanel}
                 selectedTopic={selectedTopic}

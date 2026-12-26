@@ -28,7 +28,7 @@ const Page = () => {
     }, [])
 
     return (
-        <div className='h-dvh w-full overflow-hidden bg-[#eae6df]'>
+        <div className='app-whatsapp h-dvh w-full overflow-hidden bg-[#eae6df]'>
             <div className='w-full h-[128px] bg-[#00a884]'>
                 <div className='absolute left-0 top-0 w-full h-full bg-transparent max-sm:p-0'>
                     <div className='mx-auto flex h-full w-full max-w-[1600px] overflow-hidden bg-[#F7F5F3] shadow-xl'>

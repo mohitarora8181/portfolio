@@ -52,7 +52,7 @@ export default function App() {
   }, [showToast])
 
   return (
-    <div className="app">
+    <div className="app app-maps">
       <MapView
         sections={SECTIONS}
         activeSection={activeSection}

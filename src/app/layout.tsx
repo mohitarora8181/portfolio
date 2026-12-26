@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { setPortfolioData } from "@/src/services/portfolioData";
 import { fetchPortfolioDataFromFirebase } from "@/src/services/firebasePortfolio";
+import { ThemeProvider } from "@/src/app/components/ThemeProvider";
 import "leaflet/dist/leaflet.css";
 import "./globals.css";
 import "./gmeet/index.css";
+import "./theme-overrides.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -116,8 +118,13 @@ export default async function RootLayout({
   }).replace(/</g, "\\u003c");
 
   return (
-    <html lang="en" className="w-full h-full">
+    <html lang="en" className="w-full h-full" suppressHydrationWarning>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(() => { try { const t = window.localStorage.getItem("portfolio:selected-theme"); const theme = (t === "light" || t === "sepia" || t === "dark") ? t : "light"; document.documentElement.dataset.theme = theme; document.documentElement.style.colorScheme = theme === "dark" ? "dark" : "light"; } catch (_) {} })();`,
+          }}
+        />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: structuredData }} />
         <script
           dangerouslySetInnerHTML={{
@@ -128,7 +135,7 @@ export default async function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased w-full h-full`}
       >
-        {children}
+        <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
   );
